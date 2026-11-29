@@ -1,0 +1,6 @@
+{
+  "name": "TV Remote",
+  "description": "Universal Wi-Fi and IR Smart TV remote control supporting Roku, Samsung Tizen, LG webOS, Sony Bravia, Android TV, and hardware IR blasters with D-pad, touchpad, keyboard, and quick app launch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

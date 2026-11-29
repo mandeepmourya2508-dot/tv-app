@@ -1,0 +1,66 @@
+<resources>
+    <string name="app_name">TV Remote</string>
+
+    <!-- Navigation -->
+    <string name="nav_remote">Remote</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_devices">Devices</string>
+
+    <!-- Connection & Devices -->
+    <string name="no_tv_selected">No TV Connected</string>
+    <string name="tap_to_connect">Tap to scan or add a Smart TV</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_connecting">Connecting</string>
+    <string name="status_pairing_required">Accept on TV</string>
+    <string name="status_disconnected">Offline</string>
+    <string name="status_ir_ready">IR Blaster Ready</string>
+    <string name="status_ir_unavailable">No IR Hardware</string>
+    <string name="scan_wifi_tvs">Scan Wi-Fi Network</string>
+    <string name="scanning_wifi">Scanning local Wi-Fi…</string>
+    <string name="add_tv_manually">Add TV Manually</string>
+    <string name="wake_tv">Wake TV</string>
+    <string name="connect">Connect</string>
+    <string name="connected">Active</string>
+    <string name="forget_tv">Remove</string>
+
+    <!-- Remote Controls -->
+    <string name="mode_dpad">D-Pad</string>
+    <string name="mode_touchpad">Touch</string>
+    <string name="mode_keyboard">A–Z</string>
+    <string name="mode_numpad">123</string>
+    <string name="cd_power">Power</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_home">Home</string>
+    <string name="cd_menu">Menu</string>
+    <string name="cd_info">Info</string>
+    <string name="cd_input">Input Source</string>
+    <string name="cd_keyboard">TV Keyboard</string>
+    <string name="cd_mute">Mute</string>
+    <string name="cd_vol_up">Volume Up</string>
+    <string name="cd_vol_down">Volume Down</string>
+    <string name="cd_ch_up">Channel Up</string>
+    <string name="cd_ch_down">Channel Down</string>
+    <string name="cd_scroll_up">Scroll Up</string>
+    <string name="cd_scroll_down">Scroll Down</string>
+    <string name="cd_dpad_up">Up</string>
+    <string name="cd_dpad_down">Down</string>
+    <string name="cd_dpad_left">Left</string>
+    <string name="cd_dpad_right">Right</string>
+    <string name="cd_dpad_ok">Select</string>
+    <string name="cd_play_pause">Play or Pause</string>
+    <string name="cd_rewind">Rewind</string>
+    <string name="cd_fast_forward">Fast Forward</string>
+    <string name="cd_search">Search</string>
+    <string name="cd_voice_search">Speak to Search</string>
+
+    <!-- Apps & Preferences -->
+    <string name="apps_title">TV Apps &amp; Channels</string>
+    <string name="refresh_apps">Refresh from TV</string>
+    <string name="settings_title">Remote Preferences</string>
+    <string name="pref_haptics">Tactile Haptics</string>
+    <string name="pref_haptics_desc">Vibrate subtly on every remote key press</string>
+    <string name="pref_hw_volume">Phone Volume Keys</string>
+    <string name="pref_hw_volume_desc">Control TV volume with device volume rocker</string>
+    <string name="pref_sensitivity">Touchpad Sensitivity</string>
+    <string name="pref_theme">Appearance</string>
+</resources>
